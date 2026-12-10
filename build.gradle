@@ -189,7 +189,7 @@ def versions = [
     seleniumFoundationS4  : "${baseVersion}-s4${isSnapshot ? '-SNAPSHOT' : ''}",
     seleniumGridManagerS4 : "${baseVersion}-s4${isSnapshot ? '-SNAPSHOT' : ''}",
     seleniumS4            : '4.54.0',
-    htmlunitRemote        : '4.54.0',
+    htmlunitRemote        : '4.54.1',
     htmlunit3Driver       : '4.54.0',
     htmlunit              : '5.9.0',
     appiumS4              : '10.1.1',
