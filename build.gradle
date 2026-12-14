@@ -181,7 +181,7 @@ def versions = [
     commonsText      : '1.15.0',
     jcommander       : '1.85',
     guava            : '33.6.0-jre',
-    byteBuddy        : '1.18.11',
+    byteBuddy        : '1.18.17',
     junit            : '4.13.2',
     mockito          : '4.11.0',
 
@@ -192,7 +192,7 @@ def versions = [
     htmlunitRemote        : '4.54.1',
     htmlunit3Driver       : '4.54.0',
     htmlunit              : '5.9.0',
-    appiumS4              : '10.1.1',
+    appiumS4              : '11.1.0',
     testngFoundationJ11   : '6.0.2-j11',
     jupiterFoundationJ17  : '1.0.0-j17',
     jettyServlet          : '9.4.58.v20250814',
